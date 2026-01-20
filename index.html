@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Password Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Import Karla font -->
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/css/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <h1 class="title">
+        <span class="white">Generate a</span><br />
+        <span class="green">random password</span>
+      </h1>
+      <p class="subtitle">Never use an insecure password again.</p>
+
+      <div class="options">
+        <label>
+          <input type="checkbox" id="allowNumbers" checked />
+          Allow numbers
+        </label>
+        <label>
+          <input type="checkbox" id="allowSymbols" checked />
+          Allow symbols
+        </label>
+        <label>
+          Number of characters:
+          <input type="number" id="passwordLength" min="6" max="32" value="15" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="genBtn">Generate passwords</button>
+      </div>
+
+      <div class="fields">
+        <div class="field">
+          <input class="pwd" id="firstPassword-el" type="text" readonly />
+          <button class="copy" data-target="firstPassword-el">Copy</button>
+        </div>
+        <div class="field">
+          <input class="pwd" id="secondPassword-el" type="text" readonly />
+          <button class="copy" data-target="secondPassword-el">Copy</button>
+        </div>
+      </div>
+    </article>
+  </main>
+  <script src="./src/js/main.js"></script>
+</body>
+</html>
